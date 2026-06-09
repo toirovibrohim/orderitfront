@@ -1,0 +1,32 @@
+<main class="app-shell">
+  <section class="hero" aria-labelledby="app-title">
+    <p class="eyebrow">Simple Angular application</p>
+    <h1 id="app-title">Welcome to {{ appName }}</h1>
+    <p class="summary">
+      A clean starter for ordering workflows, ready for menus, carts, and order tracking features.
+    </p>
+
+    <div class="actions" aria-label="Primary actions">
+      <a class="button button-primary" href="https://angular.dev" target="_blank" rel="noreferrer">
+        Angular docs
+      </a>
+      <a
+        class="button button-secondary"
+        href="https://angular.dev/tools/cli"
+        target="_blank"
+        rel="noreferrer"
+      >
+        CLI guide
+      </a>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="highlights-title">
+    <h2 id="highlights-title">What this starter includes</h2>
+    <ul>
+      @for (highlight of highlights; track highlight) {
+        <li>{{ highlight }}</li>
+      }
+    </ul>
+  </section>
+</main>
